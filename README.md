@@ -84,7 +84,7 @@ This repository is the active implementation of **ULFHEDNAR_JAKE's OEN-Project_M
 
 ## Prerequisites
 
-- Python 3.11+
+- Python 3.9+ (CI validates 3.9, 3.10, and 3.11; Flask 3.1.x does not support 3.8)
 - Docker and Docker Compose (for containerized deployment)
 - SSH access (for SSH tunnel functionality)
 
